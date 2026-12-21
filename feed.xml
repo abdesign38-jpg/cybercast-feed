@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>CyberCast Curator</title>
+    <link>https://github.com/abdesign38-jpg/cybercast-feed</link>
+    <description>Selección editorial diaria de podcasts públicos de ciberseguridad en español. Audio original de cada programa, no alojado por CyberCast Curator.</description>
+    <language>es</language>
+    <itunes:author>CyberCast Curator</itunes:author>
+    <itunes:block>Yes</itunes:block>
+    <atom:link href="https://raw.githubusercontent.com/abdesign38-jpg/cybercast-feed/main/feed.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 21 Dec 2026 17:08:33 GMT</lastBuildDate>
+    <item>
+      <title>Iurlek - Noticias Seguridad: Top Vulnerabilidades Críticas 21-12-2026</title>
+      <link>https://iurlek-noticias-seguridad.castos.com/episodes/top-vulnerabilidades-criticas-21-12-2026</link>
+      <guid isPermaLink="false">cybercast:9f4b246cd1aef570d2e866c2</guid>
+      <description>Programa original: Iurlek - Noticias Seguridad. Fecha original: 2026-12-21. Seleccionado el 2026-12-21. Consulta el episodio original para créditos y detalles.</description>
+      <pubDate>Mon, 21 Dec 2026 14:00:00 GMT</pubDate>
+      <enclosure url="https://episodes.castos.com/6976567bf1c2e2-81734233/2720565/c1e-6mnmvsq1v1xhz2zk5-344p6m39fxkn-wc0biv.mp3" length="23621216" type="audio/mpeg" />
+      <itunes:author>Iurlek - Noticias Seguridad</itunes:author>
+      <itunes:duration>985</itunes:duration>
+    </item>
+    <item>
+      <title>Ciberseguridad Sin Censura: Parte 2 - IA · Tu SOC con copiloto: detección, respuesta y forense con IA</title>
+      <link>https://podcasters.spotify.com/pod/show/iciberseguridad/episodes/Parte-2---IA--Tu-SOC-con-copiloto-deteccin--respuesta-y-forense-con-IA-e3tj8ae</link>
+      <guid isPermaLink="false">cybercast:439a1ab2ea09a7f1eb64aa4e</guid>
+      <description>Programa original: Ciberseguridad Sin Censura. Fecha original: 2026-12-05. Seleccionado el 2026-12-21. Consulta el episodio original para créditos y detalles.</description>
+      <pubDate>Mon, 21 Dec 2026 13:59:59 GMT</pubDate>
+      <enclosure url="https://anchor.fm/s/d000c78/podcast/play/130703118/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F438441307-44100-2-ad62d1451a9a2.m4a" length="20099116" type="audio/x-m4a" />
+      <itunes:author>Ciberseguridad Sin Censura</itunes:author>
+      <itunes:duration>1242</itunes:duration>
+    </item>
+    <item>
+      <title>CiberAfterWork: Los ciberataques saltan al mundo físico: de supermercados a bancos de sangre</title>
+      <link>https://www.capitalradio.es/audio/6b06be90bec6f8456fd5b585/144688726</link>
+      <guid isPermaLink="false">cybercast:1ab7e5b699a73c75a91ac255</guid>
+      <description>Programa original: CiberAfterWork. Fecha original: 2026-11-25. Seleccionado el 2026-12-21. Consulta el episodio original para créditos y detalles.</description>
+      <pubDate>Mon, 21 Dec 2026 13:59:58 GMT</pubDate>
+      <enclosure url="https://mdstrm.com/audio/6b06be90bec6f8456fd5b592.mp3" length="1114" type="audio/mpeg" />
+      <itunes:author>CiberAfterWork</itunes:author>
+      <itunes:duration>1741</itunes:duration>
+    </item>
+  </channel>
+</rss>
