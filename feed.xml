@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <title>CyberCast Curator</title>
     <link>https://github.com/abdesign38-jpg/cybercast-feed</link>
@@ -8,7 +8,37 @@
     <itunes:author>CyberCast Curator</itunes:author>
     <itunes:block>Yes</itunes:block>
     <atom:link href="https://raw.githubusercontent.com/abdesign38-jpg/cybercast-feed/main/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 17:08:33 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 14:46:53 GMT</lastBuildDate>
+    <item>
+      <title>Iurlek - Noticias Seguridad: Top Noticias Seguridad 22-12-2026</title>
+      <link>https://iurlek-noticias-seguridad.castos.com/episodes/top-noticias-seguridad-22-12-2026</link>
+      <guid isPermaLink="false">cybercast:0c27d54a7e39b998e3c85641</guid>
+      <description>Programa original: Iurlek - Noticias Seguridad. Fecha original: 2026-12-22. Seleccionado el 2026-12-22. Consulta el episodio original para créditos y detalles.</description>
+      <pubDate>Tue, 22 Dec 2026 14:00:00 GMT</pubDate>
+      <enclosure url="https://episodes.castos.com/6976567bf1c2e2-81734233/2721178/c1e-9z1z7b4oxdja0k0wo-rkk7dq3qt734-9xwcvn.mp3" length="13658532" type="audio/mpeg" />
+      <itunes:author>Iurlek - Noticias Seguridad</itunes:author>
+      <itunes:duration>570</itunes:duration>
+    </item>
+    <item>
+      <title>Ciberseguridad Sin Censura: Tu RFC está en oferta: El mito de la ciberseguridad gubernamental</title>
+      <link>https://podcasters.spotify.com/pod/show/iciberseguridad/episodes/Tu-RFC-est-en-oferta-El-mito-de-la-ciberseguridad-gubernamental-e3f3qi6</link>
+      <guid isPermaLink="false">cybercast:d92193a026e548d4a2cc9094</guid>
+      <description>Programa original: Ciberseguridad Sin Censura. Fecha original: 2026-02-15. Seleccionado el 2026-12-22. Consulta el episodio original para créditos y detalles.</description>
+      <pubDate>Tue, 22 Dec 2026 13:59:59 GMT</pubDate>
+      <enclosure url="https://anchor.fm/s/d000c78/podcast/play/115517446/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-15%2F418119863-44100-2-9fb00ad598bc2.mp3" length="8218330" type="audio/mpeg" />
+      <itunes:author>Ciberseguridad Sin Censura</itunes:author>
+      <itunes:duration>513</itunes:duration>
+    </item>
+    <item>
+      <title>Radio Secure Podcast: Fuego en la Línea de Producción (con Javier Lugo &amp; Miriam Valtierra)</title>
+      <link>https://www.ivoox.com/fuego-linea-produccion-con-javier-audios-mp3_rf_178499593_1.html</link>
+      <guid isPermaLink="false">cybercast:7e0825e0b654a3e73a88af26</guid>
+      <description>Programa original: Radio Secure Podcast. Fecha original: 2026-08-05. Seleccionado el 2026-12-22. Consulta el episodio original para créditos y detalles.</description>
+      <pubDate>Tue, 22 Dec 2026 13:59:58 GMT</pubDate>
+      <enclosure url="https://www.ivoox.com/fuego-linea-produccion-con-javier_mf_178499593_feed_1.mp3" length="40358556" type="audio/mpeg" />
+      <itunes:author>Radio Secure Podcast</itunes:author>
+      <itunes:duration>2522</itunes:duration>
+    </item>
     <item>
       <title>Iurlek - Noticias Seguridad: Top Vulnerabilidades Críticas 21-12-2026</title>
       <link>https://iurlek-noticias-seguridad.castos.com/episodes/top-vulnerabilidades-criticas-21-12-2026</link>
