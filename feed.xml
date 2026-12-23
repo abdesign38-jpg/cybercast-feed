@@ -8,7 +8,37 @@
     <itunes:author>CyberCast Curator</itunes:author>
     <itunes:block>Yes</itunes:block>
     <atom:link href="https://raw.githubusercontent.com/abdesign38-jpg/cybercast-feed/main/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 14:46:53 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 14:20:44 GMT</lastBuildDate>
+    <item>
+      <title>Iurlek - Noticias Seguridad: Top Vulnerabilidades Críticas 23-12-2026</title>
+      <link>https://iurlek-noticias-seguridad.castos.com/episodes/top-vulnerabilidades-criticas-23-12-2026</link>
+      <guid isPermaLink="false">cybercast:92a0edf81d8cbc3f4d100933</guid>
+      <description>Programa original: Iurlek - Noticias Seguridad. Fecha original: 2026-12-23. Seleccionado el 2026-12-23. Consulta el episodio original para créditos y detalles.</description>
+      <pubDate>Wed, 23 Dec 2026 14:00:00 GMT</pubDate>
+      <enclosure url="https://episodes.castos.com/6976567bf1c2e2-81734233/2721664/c1e-ggvgoinv2xdt050wx-25568rv8tz89-qfzaxi.mp3" length="37410734" type="audio/mpeg" />
+      <itunes:author>Iurlek - Noticias Seguridad</itunes:author>
+      <itunes:duration>1559</itunes:duration>
+    </item>
+    <item>
+      <title>CiberAfterWork: La IA impulsa "el año del gran acelerón de la ciberseguridad", según Panda Security</title>
+      <link>https://www.capitalradio.es/audio/6b2a6142ef9e27858734e79d/144713782</link>
+      <guid isPermaLink="false">cybercast:c52453b9cf6b0743a6a3b3b5</guid>
+      <description>Programa original: CiberAfterWork. Fecha original: 2026-12-22. Seleccionado el 2026-12-23. Consulta el episodio original para créditos y detalles.</description>
+      <pubDate>Wed, 23 Dec 2026 13:59:59 GMT</pubDate>
+      <enclosure url="https://mdstrm.com/audio/6b2a6142ef9e27858734e7aa.mp3" length="1114" type="audio/mpeg" />
+      <itunes:author>CiberAfterWork</itunes:author>
+      <itunes:duration>1355</itunes:duration>
+    </item>
+    <item>
+      <title>Ciberseguridad Sin Censura: Los stakeholders - ¿héroes o villanos en la Ciberseguridad?</title>
+      <link>https://podcasters.spotify.com/pod/show/iciberseguridad/episodes/Los-stakeholders---hroes-o-villanos-en-la-Ciberseguridad-e2hk7fc</link>
+      <guid isPermaLink="false">cybercast:f7931ec85667320c3504f30d</guid>
+      <description>Programa original: Ciberseguridad Sin Censura. Fecha original: 2024-03-27. Seleccionado el 2026-12-23. Consulta el episodio original para créditos y detalles.</description>
+      <pubDate>Wed, 23 Dec 2026 13:59:58 GMT</pubDate>
+      <enclosure url="https://anchor.fm/s/d000c78/podcast/play/84597676/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-2-27%2Ffc5b58e9-9e15-7548-f2b2-93eed4a79f76.mp3" length="29904801" type="audio/mpeg" />
+      <itunes:author>Ciberseguridad Sin Censura</itunes:author>
+      <itunes:duration>1245</itunes:duration>
+    </item>
     <item>
       <title>Iurlek - Noticias Seguridad: Top Noticias Seguridad 22-12-2026</title>
       <link>https://iurlek-noticias-seguridad.castos.com/episodes/top-noticias-seguridad-22-12-2026</link>
