@@ -8,7 +8,37 @@
     <itunes:author>CyberCast Curator</itunes:author>
     <itunes:block>Yes</itunes:block>
     <atom:link href="https://raw.githubusercontent.com/abdesign38-jpg/cybercast-feed/main/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 14:20:44 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 14:15:26 GMT</lastBuildDate>
+    <item>
+      <title>Iurlek - Noticias Seguridad: Top Noticias Seguridad 24-12-2026</title>
+      <link>https://iurlek-noticias-seguridad.castos.com/episodes/top-noticias-seguridad-24-12-2026</link>
+      <guid isPermaLink="false">cybercast:7ea72e73187ce8185689968b</guid>
+      <description>Programa original: Iurlek - Noticias Seguridad. Fecha original: 2026-12-24. Seleccionado el 2026-12-24. Consulta el episodio original para créditos y detalles.</description>
+      <pubDate>Thu, 24 Dec 2026 14:00:00 GMT</pubDate>
+      <enclosure url="https://episodes.castos.com/6976567bf1c2e2-81734233/2722128/c1e-6mnmvsq1xrgiz2zk5-wwwoqmgzi48-tloc1i.mp3" length="10755178" type="audio/mpeg" />
+      <itunes:author>Iurlek - Noticias Seguridad</itunes:author>
+      <itunes:duration>449</itunes:duration>
+    </item>
+    <item>
+      <title>Ciberseguridad Sin Censura: Ciberseguridad electoral: el error de las urnas electrónicas de Coahuila</title>
+      <link>https://podcasters.spotify.com/pod/show/iciberseguridad/episodes/Ciberseguridad-electoral-el-error-de-las-urnas-electrnicas-de-Coahuila-e2folve</link>
+      <guid isPermaLink="false">cybercast:38f836cdddfec077c4d20962</guid>
+      <description>Programa original: Ciberseguridad Sin Censura. Fecha original: 2024-02-14. Seleccionado el 2026-12-24. Consulta el episodio original para créditos y detalles.</description>
+      <pubDate>Thu, 24 Dec 2026 13:59:59 GMT</pubDate>
+      <enclosure url="https://anchor.fm/s/d000c78/podcast/play/82646446/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-2-19%2F8651111c-6302-0d7f-d090-74b78d2b4298.mp3" length="29221606" type="audio/mpeg" />
+      <itunes:author>Ciberseguridad Sin Censura</itunes:author>
+      <itunes:duration>1216</itunes:duration>
+    </item>
+    <item>
+      <title>Radio Secure Podcast: ¿Víctima o Corresponsable? (con Elizabeth Tenorio | Intelligent Networks)</title>
+      <link>https://www.ivoox.com/victima-o-corresponsable-con-elizabeth-tenorio-intelligent-audios-mp3_rf_164336647_1.html</link>
+      <guid isPermaLink="false">cybercast:c55d50f26c8e775bc3d368e7</guid>
+      <description>Programa original: Radio Secure Podcast. Fecha original: 2025-12-16. Seleccionado el 2026-12-24. Consulta el episodio original para créditos y detalles.</description>
+      <pubDate>Thu, 24 Dec 2026 13:59:58 GMT</pubDate>
+      <enclosure url="https://www.ivoox.com/victima-o-corresponsable-con-elizabeth-tenorio-intelligent_mf_164336647_feed_1.mp3" length="38405015" type="audio/mpeg" />
+      <itunes:author>Radio Secure Podcast</itunes:author>
+      <itunes:duration>2400</itunes:duration>
+    </item>
     <item>
       <title>Iurlek - Noticias Seguridad: Top Vulnerabilidades Críticas 23-12-2026</title>
       <link>https://iurlek-noticias-seguridad.castos.com/episodes/top-vulnerabilidades-criticas-23-12-2026</link>
