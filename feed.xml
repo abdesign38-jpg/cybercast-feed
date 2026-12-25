@@ -8,7 +8,37 @@
     <itunes:author>CyberCast Curator</itunes:author>
     <itunes:block>Yes</itunes:block>
     <atom:link href="https://raw.githubusercontent.com/abdesign38-jpg/cybercast-feed/main/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 14:15:26 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 14:13:17 GMT</lastBuildDate>
+    <item>
+      <title>Iurlek - Noticias Seguridad: Top Noticias Seguridad 25-12-2026</title>
+      <link>https://iurlek-noticias-seguridad.castos.com/episodes/top-noticias-seguridad-25-12-2026</link>
+      <guid isPermaLink="false">cybercast:cab83675a2f80bcc96367bf9</guid>
+      <description>Programa original: Iurlek - Noticias Seguridad. Fecha original: 2026-12-25. Seleccionado el 2026-12-25. Consulta el episodio original para créditos y detalles.</description>
+      <pubDate>Fri, 25 Dec 2026 14:00:00 GMT</pubDate>
+      <enclosure url="https://episodes.castos.com/6976567bf1c2e2-81734233/2722435/c1e-x1j1qtkp03wa010kr-wwwod40ji608-tqiead.mp3" length="7609200" type="audio/mpeg" />
+      <itunes:author>Iurlek - Noticias Seguridad</itunes:author>
+      <itunes:duration>318</itunes:duration>
+    </item>
+    <item>
+      <title>CiberAfterWork: Virus informáticos, más vivos que nunca en la era de la IA</title>
+      <link>https://www.capitalradio.es/audio/6ae065b63fea3b1805022128/144662250</link>
+      <guid isPermaLink="false">cybercast:d5256dbe338c16044ac254a3</guid>
+      <description>Programa original: CiberAfterWork. Fecha original: 2026-10-27. Seleccionado el 2026-12-25. Consulta el episodio original para créditos y detalles.</description>
+      <pubDate>Fri, 25 Dec 2026 13:59:59 GMT</pubDate>
+      <enclosure url="https://mdstrm.com/audio/6ae065b63fea3b1805022135.mp3" length="1114" type="audio/mpeg" />
+      <itunes:author>CiberAfterWork</itunes:author>
+      <itunes:duration>1523</itunes:duration>
+    </item>
+    <item>
+      <title>Ciberseguridad Sin Censura: Riesgo identificado, evaluado y materializado: volví</title>
+      <link>https://podcasters.spotify.com/pod/show/iciberseguridad/episodes/Riesgo-identificado--evaluado-y-materializado-volv-e3s887m</link>
+      <guid isPermaLink="false">cybercast:c7b825ffcfd64ea433a74d0a</guid>
+      <description>Programa original: Ciberseguridad Sin Censura. Fecha original: 2026-11-12. Seleccionado el 2026-12-25. Consulta el episodio original para créditos y detalles.</description>
+      <pubDate>Fri, 25 Dec 2026 13:59:58 GMT</pubDate>
+      <enclosure url="https://anchor.fm/s/d000c78/podcast/play/129294006/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-12%2F436537292-44100-2-e86489c324317.m4a" length="27346726" type="audio/x-m4a" />
+      <itunes:author>Ciberseguridad Sin Censura</itunes:author>
+      <itunes:duration>1690</itunes:duration>
+    </item>
     <item>
       <title>Iurlek - Noticias Seguridad: Top Noticias Seguridad 24-12-2026</title>
       <link>https://iurlek-noticias-seguridad.castos.com/episodes/top-noticias-seguridad-24-12-2026</link>
