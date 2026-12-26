@@ -8,7 +8,27 @@
     <itunes:author>CyberCast Curator</itunes:author>
     <itunes:block>Yes</itunes:block>
     <atom:link href="https://raw.githubusercontent.com/abdesign38-jpg/cybercast-feed/main/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 14:13:17 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:26:11 GMT</lastBuildDate>
+    <item>
+      <title>Iurlek - Noticias Seguridad: Top Noticias Seguridad 26-12-2026</title>
+      <link>https://iurlek-noticias-seguridad.castos.com/episodes/top-noticias-seguridad-26-12-2026</link>
+      <guid isPermaLink="false">cybercast:e4a0dc1a8714a0a77ea981e1</guid>
+      <description>Programa original: Iurlek - Noticias Seguridad. Fecha original: 2026-12-26. Seleccionado el 2026-12-26. Consulta el episodio original para créditos y detalles.</description>
+      <pubDate>Sat, 26 Dec 2026 14:00:00 GMT</pubDate>
+      <enclosure url="https://episodes.castos.com/6976567bf1c2e2-81734233/2722618/c1e-0oxonsm80xdb10162-9jj7nm9ou26p-puuqpz.mp3" length="5225578" type="audio/mpeg" />
+      <itunes:author>Iurlek - Noticias Seguridad</itunes:author>
+      <itunes:duration>218</itunes:duration>
+    </item>
+    <item>
+      <title>Tierra de Hackers: 148. Vamos a pasar unos años bastante jodid*s</title>
+      <link>https://www.ivoox.com/148-vamos-a-pasar-anos-bastante-jodid-s-audios-mp3_rf_183695623_1.html</link>
+      <guid isPermaLink="false">cybercast:171e52adcc66a80d5f030332</guid>
+      <description>Programa original: Tierra de Hackers. Fecha original: 2026-11-12. Seleccionado el 2026-12-26. Consulta el episodio original para créditos y detalles.</description>
+      <pubDate>Sat, 26 Dec 2026 13:59:59 GMT</pubDate>
+      <enclosure url="https://www.ivoox.com/148-vamos-a-pasar-anos-bastante-jodid-s_mf_183695623_feed_1.mp3" length="60039418" type="audio/mpeg" />
+      <itunes:author>Tierra de Hackers</itunes:author>
+      <itunes:duration>3752</itunes:duration>
+    </item>
     <item>
       <title>Iurlek - Noticias Seguridad: Top Noticias Seguridad 25-12-2026</title>
       <link>https://iurlek-noticias-seguridad.castos.com/episodes/top-noticias-seguridad-25-12-2026</link>
