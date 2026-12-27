@@ -8,7 +8,27 @@
     <itunes:author>CyberCast Curator</itunes:author>
     <itunes:block>Yes</itunes:block>
     <atom:link href="https://raw.githubusercontent.com/abdesign38-jpg/cybercast-feed/main/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 14:26:11 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 14:54:37 GMT</lastBuildDate>
+    <item>
+      <title>Ciberseguridad Sin Censura: Parte 1 - IA · El atacante ya tiene becario</title>
+      <link>https://podcasters.spotify.com/pod/show/iciberseguridad/episodes/Parte-1---IA--El-atacante-ya-tiene-becario-e3stnf3</link>
+      <guid isPermaLink="false">cybercast:553dd8799efccd931db56c90</guid>
+      <description>Programa original: Ciberseguridad Sin Censura. Fecha original: 2026-11-24. Seleccionado el 2026-12-27. Consulta el episodio original para créditos y detalles.</description>
+      <pubDate>Sun, 27 Dec 2026 14:00:00 GMT</pubDate>
+      <enclosure url="https://anchor.fm/s/d000c78/podcast/play/129997731/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-24%2F437480615-44100-2-7ad9b697270d9.m4a" length="34098019" type="audio/x-m4a" />
+      <itunes:author>Ciberseguridad Sin Censura</itunes:author>
+      <itunes:duration>2108</itunes:duration>
+    </item>
+    <item>
+      <title>CiberAfterWork: "La contraseña es la llave de casa": Panda Security alerta sobre los riesgos de la ciberseguridad en la era de la IA</title>
+      <link>https://www.capitalradio.es/audio/6abe27d321a6c42380037942/144629637</link>
+      <guid isPermaLink="false">cybercast:0b9fbb44bc8af36e08c65600</guid>
+      <description>Programa original: CiberAfterWork. Fecha original: 2026-10-01. Seleccionado el 2026-12-27. Consulta el episodio original para créditos y detalles.</description>
+      <pubDate>Sun, 27 Dec 2026 13:59:59 GMT</pubDate>
+      <enclosure url="https://mdstrm.com/audio/6abe27d321a6c42380037950.mp3" length="1114" type="audio/mpeg" />
+      <itunes:author>CiberAfterWork</itunes:author>
+      <itunes:duration>1937</itunes:duration>
+    </item>
     <item>
       <title>Iurlek - Noticias Seguridad: Top Noticias Seguridad 26-12-2026</title>
       <link>https://iurlek-noticias-seguridad.castos.com/episodes/top-noticias-seguridad-26-12-2026</link>
