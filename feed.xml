@@ -8,7 +8,27 @@
     <itunes:author>CyberCast Curator</itunes:author>
     <itunes:block>Yes</itunes:block>
     <atom:link href="https://raw.githubusercontent.com/abdesign38-jpg/cybercast-feed/main/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 14:54:37 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:44:49 GMT</lastBuildDate>
+    <item>
+      <title>Iurlek - Noticias Seguridad: Top Noticias Seguridad 28-12-2026</title>
+      <link>https://iurlek-noticias-seguridad.castos.com/episodes/top-noticias-seguridad-28-12-2026</link>
+      <guid isPermaLink="false">cybercast:52244c160d45fe194cf2b527</guid>
+      <description>Programa original: Iurlek - Noticias Seguridad. Fecha original: 2026-12-28. Seleccionado el 2026-12-28. Consulta el episodio original para créditos y detalles.</description>
+      <pubDate>Mon, 28 Dec 2026 14:00:00 GMT</pubDate>
+      <enclosure url="https://episodes.castos.com/6976567bf1c2e2-81734233/2723119/c1e-ox9x1cn961jfmpmdj-7zzpjkw8s7do-wgkuo9.mp3" length="2315329" type="audio/mpeg" />
+      <itunes:author>Iurlek - Noticias Seguridad</itunes:author>
+      <itunes:duration>97</itunes:duration>
+    </item>
+    <item>
+      <title>Cosas de Hackers: Cosas de Hackers - Ep. 9x10 #CdH118 - Hacking Ético en México con Héctor López de @HackersOIHEC</title>
+      <link>https://www.ivoox.com/cosas-hackers-ep-9x10-cdh118-audios-mp3_rf_136824705_1.html</link>
+      <guid isPermaLink="false">cybercast:c3af0d623a3ca527d0cf4ff3</guid>
+      <description>Programa original: Cosas de Hackers. Fecha original: 2024-12-12. Seleccionado el 2026-12-28. Consulta el episodio original para créditos y detalles.</description>
+      <pubDate>Mon, 28 Dec 2026 13:59:59 GMT</pubDate>
+      <enclosure url="https://www.ivoox.com/cosas-hackers-ep-9x10-cdh118_mf_136824705_feed_1.mp3" length="33160471" type="audio/mpeg" />
+      <itunes:author>Cosas de Hackers</itunes:author>
+      <itunes:duration>4145</itunes:duration>
+    </item>
     <item>
       <title>Ciberseguridad Sin Censura: Parte 1 - IA · El atacante ya tiene becario</title>
       <link>https://podcasters.spotify.com/pod/show/iciberseguridad/episodes/Parte-1---IA--El-atacante-ya-tiene-becario-e3stnf3</link>
