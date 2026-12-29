@@ -8,7 +8,27 @@
     <itunes:author>CyberCast Curator</itunes:author>
     <itunes:block>Yes</itunes:block>
     <atom:link href="https://raw.githubusercontent.com/abdesign38-jpg/cybercast-feed/main/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 28 Dec 2026 14:44:49 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:45:57 GMT</lastBuildDate>
+    <item>
+      <title>Iurlek - Noticias Seguridad: Top Noticias Seguridad 29-12-2026</title>
+      <link>https://iurlek-noticias-seguridad.castos.com/episodes/top-noticias-seguridad-29-12-2026</link>
+      <guid isPermaLink="false">cybercast:60e18dd87ca2f37fe8113826</guid>
+      <description>Programa original: Iurlek - Noticias Seguridad. Fecha original: 2026-12-29. Seleccionado el 2026-12-29. Consulta el episodio original para créditos y detalles.</description>
+      <pubDate>Tue, 29 Dec 2026 14:00:00 GMT</pubDate>
+      <enclosure url="https://episodes.castos.com/6976567bf1c2e2-81734233/2723571/c1e-6mnmvsq2g9wuz2zk5-7zzp7877uqq1-vm3gy7.mp3" length="10947649" type="audio/mpeg" />
+      <itunes:author>Iurlek - Noticias Seguridad</itunes:author>
+      <itunes:duration>457</itunes:duration>
+    </item>
+    <item>
+      <title>Radio Secure Podcast: Shadow AI: El Empleado Invisible (con ISDI México)</title>
+      <link>https://www.ivoox.com/shadow-ai-el-empleado-invisible-con-isdi-mexico-audios-mp3_rf_174695148_1.html</link>
+      <guid isPermaLink="false">cybercast:945818918549f85b2362fae2</guid>
+      <description>Programa original: Radio Secure Podcast. Fecha original: 2026-06-01. Seleccionado el 2026-12-29. Consulta el episodio original para créditos y detalles.</description>
+      <pubDate>Tue, 29 Dec 2026 13:59:59 GMT</pubDate>
+      <enclosure url="https://www.ivoox.com/shadow-ai-el-empleado-invisible-con-isdi-mexico_mf_174695148_feed_1.mp3" length="60402625" type="audio/mpeg" />
+      <itunes:author>Radio Secure Podcast</itunes:author>
+      <itunes:duration>3775</itunes:duration>
+    </item>
     <item>
       <title>Iurlek - Noticias Seguridad: Top Noticias Seguridad 28-12-2026</title>
       <link>https://iurlek-noticias-seguridad.castos.com/episodes/top-noticias-seguridad-28-12-2026</link>
