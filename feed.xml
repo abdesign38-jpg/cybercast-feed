@@ -8,7 +8,27 @@
     <itunes:author>CyberCast Curator</itunes:author>
     <itunes:block>Yes</itunes:block>
     <atom:link href="https://raw.githubusercontent.com/abdesign38-jpg/cybercast-feed/main/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 14:45:57 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:53:27 GMT</lastBuildDate>
+    <item>
+      <title>Iurlek - Noticias Seguridad: Top Vulnerabilidades Críticas 30-12-2026</title>
+      <link>https://iurlek-noticias-seguridad.castos.com/episodes/top-vulnerabilidades-criticas-30-12-2026</link>
+      <guid isPermaLink="false">cybercast:acb6d0943c28907a76d90020</guid>
+      <description>Programa original: Iurlek - Noticias Seguridad. Fecha original: 2026-12-30. Seleccionado el 2026-12-30. Consulta el episodio original para créditos y detalles.</description>
+      <pubDate>Wed, 30 Dec 2026 14:00:00 GMT</pubDate>
+      <enclosure url="https://episodes.castos.com/6976567bf1c2e2-81734233/2724057/c1e-n737gh859d2io0oqd-6zz5o76db79z-jxbrpn.mp3" length="34572582" type="audio/mpeg" />
+      <itunes:author>Iurlek - Noticias Seguridad</itunes:author>
+      <itunes:duration>1441</itunes:duration>
+    </item>
+    <item>
+      <title>Ciberseguridad Sin Censura: Gobernanza en Ciberseguridad y el #Ransomware</title>
+      <link>https://podcasters.spotify.com/pod/show/iciberseguridad/episodes/Gobernanza-en-Ciberseguridad-y-el-Ransomware-e2jngm5</link>
+      <guid isPermaLink="false">cybercast:ccdd36b3d3d9c7edeec43f0b</guid>
+      <description>Programa original: Ciberseguridad Sin Censura. Fecha original: 2024-05-16. Seleccionado el 2026-12-30. Consulta el episodio original para créditos y detalles.</description>
+      <pubDate>Wed, 30 Dec 2026 13:59:59 GMT</pubDate>
+      <enclosure url="https://anchor.fm/s/d000c78/podcast/play/86802565/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-4-16%2F0f908271-9a2f-9381-f18b-79c8b8c5a8e8.mp3" length="43563049" type="audio/mpeg" />
+      <itunes:author>Ciberseguridad Sin Censura</itunes:author>
+      <itunes:duration>2722</itunes:duration>
+    </item>
     <item>
       <title>Iurlek - Noticias Seguridad: Top Noticias Seguridad 29-12-2026</title>
       <link>https://iurlek-noticias-seguridad.castos.com/episodes/top-noticias-seguridad-29-12-2026</link>
