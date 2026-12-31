@@ -8,7 +8,27 @@
     <itunes:author>CyberCast Curator</itunes:author>
     <itunes:block>Yes</itunes:block>
     <atom:link href="https://raw.githubusercontent.com/abdesign38-jpg/cybercast-feed/main/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 14:53:27 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:08:42 GMT</lastBuildDate>
+    <item>
+      <title>Iurlek - Noticias Seguridad: Top Vulnerabilidades Críticas 29-12-2026</title>
+      <link>https://iurlek-noticias-seguridad.castos.com/episodes/top-vulnerabilidades-criticas-29-12-2026</link>
+      <guid isPermaLink="false">cybercast:30df9b0062b1a7c4316b8a58</guid>
+      <description>Programa original: Iurlek - Noticias Seguridad. Fecha original: 2026-12-29. Seleccionado el 2026-12-31. Consulta el episodio original para créditos y detalles.</description>
+      <pubDate>Thu, 31 Dec 2026 14:00:00 GMT</pubDate>
+      <enclosure url="https://episodes.castos.com/6976567bf1c2e2-81734233/2723557/c1e-81g15t897z0f4v4rx-8dd5kokmav04-ujers5.mp3" length="36638346" type="audio/mpeg" />
+      <itunes:author>Iurlek - Noticias Seguridad</itunes:author>
+      <itunes:duration>1527</itunes:duration>
+    </item>
+    <item>
+      <title>Radio Secure Podcast: Mercado Ciberseguro: eCommerce &amp; Fraudes (con Juan Paredes | Mercado Libre)</title>
+      <link>https://www.ivoox.com/mercado-ciberseguro-ecommerce-fraudes-con-juan-paredes-audios-mp3_rf_161836126_1.html</link>
+      <guid isPermaLink="false">cybercast:95a4cf2402dcce3f3a53426c</guid>
+      <description>Programa original: Radio Secure Podcast. Fecha original: 2025-11-04. Seleccionado el 2026-12-31. Consulta el episodio original para créditos y detalles.</description>
+      <pubDate>Thu, 31 Dec 2026 13:59:59 GMT</pubDate>
+      <enclosure url="https://www.ivoox.com/mercado-ciberseguro-ecommerce-fraudes-con-juan-paredes_mf_161836126_feed_1.mp3" length="39821897" type="audio/mpeg" />
+      <itunes:author>Radio Secure Podcast</itunes:author>
+      <itunes:duration>2488</itunes:duration>
+    </item>
     <item>
       <title>Iurlek - Noticias Seguridad: Top Vulnerabilidades Críticas 30-12-2026</title>
       <link>https://iurlek-noticias-seguridad.castos.com/episodes/top-vulnerabilidades-criticas-30-12-2026</link>
