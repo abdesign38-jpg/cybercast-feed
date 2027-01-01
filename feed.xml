@@ -8,7 +8,27 @@
     <itunes:author>CyberCast Curator</itunes:author>
     <itunes:block>Yes</itunes:block>
     <atom:link href="https://raw.githubusercontent.com/abdesign38-jpg/cybercast-feed/main/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 14:08:42 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:48:16 GMT</lastBuildDate>
+    <item>
+      <title>Iurlek - Noticias Seguridad: Top Noticias Seguridad 31-12-2026</title>
+      <link>https://iurlek-noticias-seguridad.castos.com/episodes/top-noticias-seguridad-31-12-2026</link>
+      <guid isPermaLink="false">cybercast:ddf31f55678cbcfb12b7a042</guid>
+      <description>Programa original: Iurlek - Noticias Seguridad. Fecha original: 2026-12-31. Seleccionado el 2027-01-01. Consulta el episodio original para créditos y detalles.</description>
+      <pubDate>Fri, 01 Jan 2027 14:00:00 GMT</pubDate>
+      <enclosure url="https://episodes.castos.com/6976567bf1c2e2-81734233/2724623/c1e-5n0n8aomzmwunknqr-255zpz0vhxg-l3zxut.mp3" length="9384063" type="audio/mpeg" />
+      <itunes:author>Iurlek - Noticias Seguridad</itunes:author>
+      <itunes:duration>391</itunes:duration>
+    </item>
+    <item>
+      <title>Ciberseguridad Sin Censura: Infostealers vs la Privacidad en la Era Digital</title>
+      <link>https://podcasters.spotify.com/pod/show/iciberseguridad/episodes/Infostealers-vs-la-Privacidad-en-la-Era-Digital-e2igfbe</link>
+      <guid isPermaLink="false">cybercast:953b0b011b3a8ea1ae9b44f6</guid>
+      <description>Programa original: Ciberseguridad Sin Censura. Fecha original: 2024-04-17. Seleccionado el 2027-01-01. Consulta el episodio original para créditos y detalles.</description>
+      <pubDate>Fri, 01 Jan 2027 13:59:59 GMT</pubDate>
+      <enclosure url="https://anchor.fm/s/d000c78/podcast/play/85523246/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-3-17%2F66c91ccb-2312-946b-6d1a-1711d7880a9f.mp3" length="47435859" type="audio/mpeg" />
+      <itunes:author>Ciberseguridad Sin Censura</itunes:author>
+      <itunes:duration>2964</itunes:duration>
+    </item>
     <item>
       <title>Iurlek - Noticias Seguridad: Top Vulnerabilidades Críticas 29-12-2026</title>
       <link>https://iurlek-noticias-seguridad.castos.com/episodes/top-vulnerabilidades-criticas-29-12-2026</link>
