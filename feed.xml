@@ -8,7 +8,27 @@
     <itunes:author>CyberCast Curator</itunes:author>
     <itunes:block>Yes</itunes:block>
     <atom:link href="https://raw.githubusercontent.com/abdesign38-jpg/cybercast-feed/main/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 01 Jan 2027 14:48:16 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 14:44:45 GMT</lastBuildDate>
+    <item>
+      <title>Iurlek - Noticias Seguridad: Top Noticias Seguridad 01-01-2027</title>
+      <link>https://iurlek-noticias-seguridad.castos.com/episodes/top-noticias-seguridad-01-01-2027</link>
+      <guid isPermaLink="false">cybercast:290f77343eb53e8032ceb424</guid>
+      <description>Programa original: Iurlek - Noticias Seguridad. Fecha original: 2027-01-01. Seleccionado el 2027-01-02. Consulta el episodio original para créditos y detalles.</description>
+      <pubDate>Sat, 02 Jan 2027 14:00:00 GMT</pubDate>
+      <enclosure url="https://episodes.castos.com/6976567bf1c2e2-81734233/2724774/c1e-kvkv0b8jrpgux3xg2-okkgx3x3cm2m-x6qotr.mp3" length="4144736" type="audio/mpeg" />
+      <itunes:author>Iurlek - Noticias Seguridad</itunes:author>
+      <itunes:duration>173</itunes:duration>
+    </item>
+    <item>
+      <title>Tierra de Hackers: 139. Flock Safety</title>
+      <link>https://www.ivoox.com/139-flock-safety-audios-mp3_rf_163141357_1.html</link>
+      <guid isPermaLink="false">cybercast:7f83ce5a5710efbfb6b6ebce</guid>
+      <description>Programa original: Tierra de Hackers. Fecha original: 2025-11-24. Seleccionado el 2027-01-02. Consulta el episodio original para créditos y detalles.</description>
+      <pubDate>Sat, 02 Jan 2027 13:59:59 GMT</pubDate>
+      <enclosure url="https://www.ivoox.com/139-flock-safety_mf_163141357_feed_1.mp3" length="48648359" type="audio/mpeg" />
+      <itunes:author>Tierra de Hackers</itunes:author>
+      <itunes:duration>3040</itunes:duration>
+    </item>
     <item>
       <title>Iurlek - Noticias Seguridad: Top Noticias Seguridad 31-12-2026</title>
       <link>https://iurlek-noticias-seguridad.castos.com/episodes/top-noticias-seguridad-31-12-2026</link>
